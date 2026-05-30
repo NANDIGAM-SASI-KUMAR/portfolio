@@ -1,0 +1,13 @@
+PLACE YOUR PROFILE PHOTO HERE
+=============================
+
+1. Save your photo as:   profile.jpg   (or profile.png — then change the
+   filename in src/Portfolio.jsx where it says  photo: "/profile.jpg")
+
+2. Put it directly inside this  public/  folder, next to favicon.svg
+
+3. That's it. The hero will automatically show your photo instead of the
+   "NSK" monogram. A square photo (e.g. 600x600) looks best.
+
+Optional: add an  og-image.png  (1200x630) here for nice link previews
+when you share the site on LinkedIn / WhatsApp / Twitter.
